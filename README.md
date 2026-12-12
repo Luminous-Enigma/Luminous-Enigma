@@ -1,7 +1,11 @@
 ## Hi, I'm Luminous Enigma 👋🏾
 
 I started making apps to solve problems in my own life: transcribing videos, researching subjects, transcribing my
-words, playing PC games on my phone. Along the way they got good enough to share, so now I do.
+words, playing PC games on my phone.
+
+Along the way they got good enough to share, so now I do.
+
+Creative expression is weaved into every app as well via Soul Mark Theme Suite. I want everyone who uses any of my apps to have the option to make it their own by personalizing their app theme.
 
 **What you're paying for when you buy one of my apps:** the app itself, every update and fix
 as games and phones change, and one person who answers when something breaks. Prices stay
