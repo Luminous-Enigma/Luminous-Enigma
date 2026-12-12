@@ -1,6 +1,6 @@
-## Hi, I'm Luminous Enigma 👋
+## Hi, I'm Luminous Enigma 👋🏾
 
-I started making apps to solve problems in my own life: editing my videos, transcribing my
+I started making apps to solve problems in my own life: transcribing videos, researching subjects, transcribing my
 words, playing PC games on my phone. Along the way they got good enough to share, so now I do.
 
 **What you're paying for when you buy one of my apps:** the app itself, every update and fix
