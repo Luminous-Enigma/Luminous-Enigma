@@ -1,7 +1,7 @@
 ## Hi, I'm Luminous Enigma 👋🏾
 
 I started making apps to solve problems in my own life: transcribing videos, researching subjects, transcribing my
-words, playing PC games on my phone.
+words, playing PC games on my phone, and just making certain tools and things for fun.
 
 Along the way they got good enough to share, so now I do.
 
