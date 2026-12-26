@@ -19,7 +19,7 @@ I'm one person making things with care. Apps, music, research and more live unde
 
 <!-- apps:start -->
 - **[Browser Gaming Pad](https://github.com/Luminous-Enigma/Browser-Gaming-Pad)**: touch controls for keyboard and mouse browser games on Android. Making PC to Android possible. *Out now, free.*
-- **[Soul Mark Themes](https://github.com/Luminous-Enigma/Soul-Mark-Themes)**: free, open themes for any app, readable in every combination. *Out now, free and open (MIT).*
+- **[Soul Mark Themes](https://github.com/Luminous-Enigma/Soul-Mark-Themes)**: free, open themes for any app, readable in every combination. *Out now, free (MIT, except some pictures).*
 - **[Cornerstone](https://github.com/Luminous-Enigma/Cornerstone)**: the rules, checks and templates I build every app on, so people and AI agents can both use them safely. *Out now, free and open (MIT).*
 - **[Hurricane Mesh](https://github.com/Luminous-Enigma/Hurricane-Mesh)**: a neighborhood board for when the power, internet and cell towers are down. Not a replacement for 911. *Planned, no app yet.*
 <!-- apps:end -->
